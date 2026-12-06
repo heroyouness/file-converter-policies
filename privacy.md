@@ -18,7 +18,7 @@ The Ad Test edition uses the Google Mobile Ads SDK to request demo ads. Google m
 
 ## Optional usage analytics
 
-Usage analytics are off by default. If you enable them in Settings, Google Analytics for Firebase processes app usage and device information and receives events about successfully saved conversions and output formats. File names, paths and contents are excluded from these events. You can turn usage analytics off in Settings. Advertising personalization is disabled for Analytics. [Firebase privacy information](https://firebase.google.com/support/privacy)
+Usage analytics are on by default in private Ad Test v7 and off by default in Ad Test v6. While enabled, Google Analytics for Firebase processes app usage and device information and receives events about successfully saved conversions and output formats. File names, paths and contents are excluded from these events. You can turn usage analytics off in Settings. Advertising personalization is disabled for Analytics. [Firebase privacy information](https://firebase.google.com/support/privacy)
 
 ## Contact
 
