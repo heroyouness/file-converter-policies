@@ -6,7 +6,7 @@ This policy covers File Converter for Android, including its AdMob test edition.
 
 ## Files and conversions
 
-File Converter reads files you choose through Android’s file picker and converts them on your device. The app does not upload the contents of your files to the developer or send them to Google Ads. If you open, save or share a file through a cloud provider or another app, that service handles the copy under its own privacy policy.
+File Converter reads files you choose through Android’s file picker and converts them on your device. The app does not upload the contents of your files to the developer or send them to Google Ads or Google Analytics. If you open, save or share a file through a cloud provider or another app, that service handles the copy under its own privacy policy.
 
 ## Local storage
 
@@ -15,6 +15,10 @@ The app saves preferences, local ratings and conversion history on your device. 
 ## Advertising
 
 The Ad Test edition uses the Google Mobile Ads SDK to request demo ads. Google may process device or network information, such as IP address, ad interactions, diagnostics and identifiers available to the SDK, for purposes such as ad delivery, measurement and fraud prevention. The test edition is configured to request non-personalized ads. File conversion works offline. [How Google uses information from sites and apps that use its services](https://policies.google.com/technologies/partner-sites) · [Google Mobile Ads SDK data disclosure](https://developers.google.com/admob/android/privacy/play-data-disclosure)
+
+## Optional usage analytics
+
+Usage analytics are off by default. If you enable them in Settings, Google Analytics for Firebase processes app usage and device information and receives events about successfully saved conversions and output formats. File names, paths and contents are excluded from these events. You can turn usage analytics off in Settings. Advertising personalization is disabled for Analytics. [Firebase privacy information](https://firebase.google.com/support/privacy)
 
 ## Contact
 
