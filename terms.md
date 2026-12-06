@@ -14,7 +14,7 @@ Keep a copy of your original files and check the converted result before using i
 
 ## External services
 
-The Ad Test edition may show Google demonstration ads. Ads and external links may open other apps or websites. Those services have their own terms and privacy policies.
+Ad-enabled versions may show ads from Google. Private test versions through v8 use demonstration ads. Ads and external links may open other apps or websites. Those services have their own terms and privacy policies.
 
 ## Updates
 
