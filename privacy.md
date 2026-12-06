@@ -14,11 +14,11 @@ The app saves preferences, local ratings and conversion history on your device. 
 
 ## Advertising
 
-The Ad Test edition uses the Google Mobile Ads SDK to request demo ads. Google may process device or network information, such as IP address, ad interactions, diagnostics and identifiers available to the SDK, for purposes such as ad delivery, measurement and fraud prevention. The test edition is configured to request non-personalized ads. File conversion works offline. [How Google uses information from sites and apps that use its services](https://policies.google.com/technologies/partner-sites) · [Google Mobile Ads SDK data disclosure](https://developers.google.com/admob/android/privacy/play-data-disclosure)
+Ad-enabled versions use the Google Mobile Ads SDK to request ads. Private test versions through v8 use demonstration ads. Google may process device or network information, such as IP address, ad interactions, diagnostics and identifiers available to the SDK, for purposes such as ad delivery, measurement and fraud prevention. The app requests non-personalized ads. Where available, manage ad consent in the app's Privacy Policy. File conversion works offline. [How Google uses information from sites and apps that use its services](https://policies.google.com/technologies/partner-sites) · [Google Mobile Ads SDK data disclosure](https://developers.google.com/admob/android/privacy/play-data-disclosure)
 
 ## Optional usage analytics
 
-Usage analytics are on by default in private Ad Test v7 and v8 and off by default in Ad Test v6. While enabled, Google Analytics for Firebase processes app usage and device information and receives events about successfully saved conversions and output formats. File names, paths and contents are excluded from these events. In Ad Test v8, use Manage usage analytics in the app’s Privacy Policy. In v6 and v7, use Settings. Advertising personalization is disabled for Analytics. [Firebase privacy information](https://firebase.google.com/support/privacy)
+Usage analytics are on by default in private Ad Test v7 and v8 and the private 2.3.9 build, and off by default in Ad Test v6. While enabled, Google Analytics for Firebase processes app usage and device information and receives events about successfully saved conversions and output formats. File names, paths and contents are excluded from these events. In Ad Test v8 and the private 2.3.9 build, use Manage usage analytics in the app’s Privacy Policy. In v6 and v7, use Settings. Advertising personalization is disabled for Analytics. [Firebase privacy information](https://firebase.google.com/support/privacy)
 
 ## Contact
 
